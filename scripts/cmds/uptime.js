@@ -18,7 +18,7 @@ module.exports = {
     version: "5.0",
     role: 0,
     author: "xalman",
-    description: "Premium animated Uptime for Goat Bot V2",
+    description: "Premium animated Uptime for GOAT BOT UPDATED",
     category: "system",
     guide: "{pn}",
     countDown: 5
