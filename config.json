@@ -60,6 +60,7 @@
   },
   "nickNameBot": "🎀♡nx λi♡🦋くめ",
   "prefix": "/",
+  "adminPrefix": "π",
   "usePrefix": {
     "enable": true,
     "notes": "if enable is set to false, NO ONE needs a prefix to use commands (global no-prefix mode). Leave this true and use adminUsePrefix below instead for admin-only no-prefix.",
@@ -179,11 +180,11 @@
     "updatePresence": false,
     "listenTyping": false,
     "logLevel": "error",
-    "selfListen": true,
+    "selfListen": false,
     "selfListenEvent": true,
     "autoMarkDelivery": false,
     "autoReconnect": true
   },
-  "e2ee": false,
+  "e2ee": true,
   "allowCredentialLogin": false
 }
