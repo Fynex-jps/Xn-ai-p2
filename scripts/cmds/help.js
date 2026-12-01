@@ -105,7 +105,7 @@ module.exports = {
 
       let helpMsg = `╭━━━〔𝙂𝙊𝘼𝙏 𝘽𝙊𝙏 𝙐𝙋𝘿𝘼𝙏𝙀𝘿〕━━━╮
 ┃
-┃ 👑 𝙊𝙒𝙉𝙀𝙍 : 𝙓𝘼𝙇𝙈𝘼𝙉
+┃ 👑 𝙊𝙒𝙉𝙀𝙍 : APON 🎀
 ┃ ⚙️ 𝙋𝙍𝙀𝙁𝙄𝙓 : ${prefix}
 ┃ 📦 𝘾𝙊𝙈𝙈𝘼𝙉𝘿𝙎 : ${totalCommands}
 ┃
@@ -127,7 +127,7 @@ module.exports = {
       }
 
       helpMsg += `╰━━━━━━━━━━━━━━━━━━━━━━━━╯
-       ⚡ 𝙋𝙊𝙒𝙀𝙍𝙀𝘿 𝘽𝙔 𝙓𝘼𝙇𝙈𝘼𝙉`;
+       ⚡ OWNER APON`;
 
       try {
         const video = await axios.get(VIDEO_URL, {
