@@ -24,13 +24,13 @@
     "enable": true
   },
   "adminBot": [
-    "61596376100114"
+    "100044538830416"
   ],
   "devUsers": [
-    "61596376100114"
+    "100044538830416"
   ],
   "premiumUsers": [
-    "61596376100114"
+    "100044538830416"
   ],
   "reactBy": {
     "delete": [
@@ -58,9 +58,9 @@
     "whiteListIds": [],
     "notes": "if you enable this feature, only the ids in the whiteListIds section can use the bot"
   },
-  "nickNameBot": "🎀♡nx λi♡🦋くめ",
-  "prefix": "/",
-  "adminPrefix": "π",
+  "nickNameBot": "🎀♡KIRITO🦋く",
+  "prefix": ",",
+  "adminPrefix": "•",
   "usePrefix": {
     "enable": true,
     "notes": "if enable is set to false, NO ONE needs a prefix to use commands (global no-prefix mode). Leave this true and use adminUsePrefix below instead for admin-only no-prefix.",
